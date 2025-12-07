@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Able Builders & Garden Services | Ashburton, Devon</title>
+  <meta name="description" content="Able Builders & Garden Services in Ashburton, Devon. Retaining walls, garden walls, rendering, small building projects, patios, lawn mowing, hedge trimming and jet washing. Reliable, affordable and professional." />
+  <style>
+    :root {
+      --bg-main: #050608;
+      --bg-alt: #10131a;
+      --accent: #00ff6a;
+      --accent2: #ffdd00;
+      --text-main: #fdfdfd;
+      --text-muted: #b5bccb;
+      --danger: #ff4b4b;
+      --max-width: 1100px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+      background: radial-gradient(circle at top left, #151822 0, #050608 45%);
+      color: var(--text-main);
+      line-height: 1.6;
+      font-weight: 600; /* bold overall */
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 1.2rem;
+    }
+
+    header {
+      border-bottom: 2px solid #222632;
+      background: rgba(0, 0, 0, 0.8);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: 0.9rem 0;
+    }
+
+    .logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .logo-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      border: 2px solid var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.7rem;
+      color: var(--accent);
+      text-shadow: 0 0 8px rgba(0, 255, 106, 0.8);
+    }
+
+    .logo-text h1 {
+      font-size: 1.2rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .logo-text span {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+    }
+
+    .header-contact {
+      text-align: right;
+      font-size: 0.85rem;
+    }
+
+    .header-contact strong {
+      color: var(--accent2);
+    }
+
+    .header-contact a {
+      display: inline-block;
+      margin-top: 0.25rem;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid var(--accent);
+      font-weight: 800;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      color: var(--accent);
+      text-shadow: 0 0 6px rgba(0, 255, 106, 0.8);
+    }
+
+    .hero {
+      padding: 2.6rem 0 2.8rem;
+      border-bottom: 2px solid #222632;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .hero-eyebrow {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--accent2);
+      margin-bottom: 0.5rem;
+    }
+
+    .hero h2 {
+      font-size: 2.3rem;
+      line-height: 1.1;
+      text-transform: uppercase;
+      text-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+      margin-bottom: 0.7rem;
+    }
+
+    .hero h2 span {
+      color: var(--accent);
+    }
+
+    .hero p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+    }
+
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .hero-tag {
+      border-radius: 999px;
+      border: 1px solid var(--accent2);
+      padding: 0.22rem 0.7rem;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--accent2);
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      align-items: center;
+      margin-bottom: 0.5rem;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), #b0ffcf);
+      color: #000;
+      padding: 0.65rem 1.4rem;
+      border-radius: 999px;
+      font-weight: 900;
+      text-transform: uppercase;
+      font-size: 0.9rem;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 0 18px rgba(0, 255, 106, 0.7);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      padding: 0.55rem 1.2rem;
+      border-radius: 999px;
+      border: 1px dashed var(--accent2);
+      font-weight: 800;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      color: var(--accent2);
+      cursor: pointer;
+    }
+
+    .hero-note {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .hero-card {
+      background: linear-gradient(145deg, #10131a, #050608);
+      border-radius: 14px;
+      border: 1px solid #262b3a;
+      padding: 1.1rem;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+    }
+
+    .hero-card h3 {
+      font-size: 1rem;
+      margin-bottom: 0.6rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+
+    .hero-card ul {
+      list-style: none;
+      margin-bottom: 0.8rem;
+      font-size: 0.88rem;
+    }
+
+    .hero-card li::before {
+      content: "▹ ";
+      color: var(--accent2);
+    }
+
+    .hero-card li {
+      margin-bottom: 0.25rem;
+    }
+
+    .hero-card p {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    main {
+      padding: 2.4rem 0 2.8rem;
+    }
+
+    section {
+      margin-bottom: 2.6rem;
+    }
+
+    .section-title {
+      font-size: 1.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      margin-bottom: 0.4rem;
+      color: var(--accent2);
+    }
+
+    .section-heading {
+      font-size: 1.2rem;
+      text-transform: uppercase;
+      margin-bottom: 0.8rem;
+    }
+
+    .section-subtitle {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 1.2rem;
+      max-width: 640px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--bg-alt);
+      border-radius: 12px;
+      padding: 1rem;
+      border: 1px solid #262b3a;
+      box-shadow: 0 0 12px rgba(0, 0, 0, 0.7);
+    }
+
+    .card h3 {
+      font-size: 1rem;
+      margin-bottom: 0.3rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+
+    .card p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 0.3rem;
+    }
+
+    .price-line {
+      font-size: 0.88rem;
+      color: var(--accent2);
+      margin-top: 0.25rem;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+      gap: 2rem;
+      align-items: flex-start;
+    }
+
+    .list {
+      list-style: none;
+      font-size: 0.88rem;
+    }
+
+    .list li {
+      margin-bottom: 0.3rem;
+    }
+
+    .list li::before {
+      content: "★ ";
+      color: var(--accent);
+    }
+
+    .contact-box {
+      background: var(--bg-alt);
+      border-radius: 12px;
+      padding: 1.2rem 1rem;
+      border: 1px solid var(--accent);
+      text-align: center;
+      box-shadow: 0 0 16px rgba(0, 255, 106, 0.4);
+    }
+
+    .contact-box h3 {
+      margin-bottom: 0.5rem;
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent2);
+    }
+
+    .contact-phone {
+      font-size: 1.3rem;
+      letter-spacing: 0.12em;
+      margin-bottom: 0.4rem;
+      color: var(--accent);
+      text-shadow: 0 0 10px rgba(0, 255, 106, 0.9);
+    }
+
+    .contact-box p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+      margin-top: 0.5rem;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 0 12px rgba(0, 0, 0, 0.6);
+    }
+
+    th,
+    td {
+      padding: 0.6rem 0.5rem;
+      border-bottom: 1px solid #262b3a;
+    }
+
+    th {
+      background: linear-gradient(135deg, #141826, #050608);
+      text-align: left;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-size: 0.78rem;
+      color: var(--accent2);
+    }
+
+    tr:nth-child(even) td {
+      background: #11141f;
+    }
+
+    tr:nth-child(odd) td {
+      background: #090b11;
+    }
+
+    .price-note {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 0.4rem;
+    }
+
+    .reviews {
+      font-size: 0.86rem;
+    }
+
+    .review {
+      margin-bottom: 0.7rem;
+      padding: 0.7rem;
+      border-left: 3px solid var(--accent);
+      background: #0a0e16;
+      border-radius: 6px;
+    }
+
+    .review strong {
+      color: var(--accent2);
+    }
+
+    footer {
+      background: #000;
+      border-top: 2px solid #222632;
+      padding: 1rem 0;
+      font-size: 0.8rem;
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    footer span {
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    /* Responsive */
+    @media (max-width: 800px) {
+      .hero-grid,
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .top-bar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .header-contact {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container top-bar">
+      <div class="logo-wrap">
+        <div class="logo-icon">A</div>
+        <div class="logo-text">
+          <h1>ABLE BUILDERS</h1>
+          <span>&amp; GARDEN SERVICES · ASHBURTON · DEVON</span>
+        </div>
+      </div>
+      <div class="header-contact">
+        <div>Call or WhatsApp</div>
+        <strong>07894 464649</strong><br />
+        <a href="tel:07894464649">Tap to Call Now</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-eyebrow">Reliable · Affordable · Professional</div>
+        <h2>
+          Bold, Bright &amp; Solid<br />
+          <span>Building &amp; Garden Services</span>
+        </h2>
+        <p>
+          Small building projects, retaining and garden walls, patios, rendering,
+          lawn mowing, hedge trimming and jet washing across Ashburton and South Devon.
+        </p>
+        <div class="hero-tags">
+          <span class="hero-tag">Ashburton</span>
+          <span class="hero-tag">South Devon</span>
+          <span class="hero-tag">Builders</span>
+          <span class="hero-tag">Garden Services</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn-primary" href="tel:07894464649">Call for a Free Quote</a>
+          <a class="btn-secondary" href="https://wa.me/447894464649" target="_blank">
+            Message on WhatsApp
+          </a>
+        </div>
+        <div class="hero-note">
+          No obligation · Clear pricing · Local, hardworking and family minded.
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>Popular Jobs</h3>
+        <ul>
+          <li>Retaining walls &amp; garden walls</li>
+          <li>New patios &amp; patio repairs</li>
+          <li>Lawn mowing &amp; hedge trimming</li>
+          <li>Jet washing driveways &amp; paths</li>
+        </ul>
+        <p>
+          Serving Ashburton, Buckfastleigh, Totnes, Newton Abbot, Bovey Tracey
+          and surrounding areas. Evening quotes available.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="about">
+      <div class="section-title">About</div>
+      <div class="section-heading">Able Builders &amp; Garden Services</div>
+      <div class="about-grid">
+        <div>
+          <p class="section-subtitle">
+            A local, hardworking business based in Ashburton, Devon. We take pride in
+            delivering bold, clean and professional work on every job, big or small.
+          </p>
+          <ul class="list">
+            <li>Local and family-minded – we respect your home and your neighbours.</li>
+            <li>Clear quotes given before work starts – no hidden extras.</li>
+            <li>Tidy worksite from start to finish – we clean up properly.</li>
+            <li>Flexible times – weekend and evening quotes available.</li>
+            <li>Happy to take on both small jobs and larger projects.</li>
+          </ul>
+        </div>
+        <div class="contact-box">
+          <h3>Book Your Free Quote</h3>
+          <div class="contact-phone">07894 464649</div>
+          <p>Call, text or WhatsApp to arrange a visit.</p>
+          <p style="margin-top:0.6rem;">Areas covered:</p>
+          <p>Ashburton · Buckfastleigh · Totnes · Newton Abbot · Bovey Tracey · Nearby villages</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="section-title">Services</div>
+      <div class="section-heading">What We Do</div>
+      <p class="section-subtitle">
+        Building, hard landscaping and garden services in one place.
+        All work is quoted individually to keep pricing fair and transparent.
+      </p>
+      <div class="services-grid">
+        <div class="card">
+          <h3>Retaining &amp; Garden Walls</h3>
+          <p>Strong, long-lasting retaining and boundary walls in block, brick or concrete.</p>
+          <div class="price-line">From £300–£350</div>
+        </div>
+        <div class="card">
+          <h3>Patios &amp; Paving</h3>
+          <p>New patios and paths laid with proper preparation, or repairs to existing slabs.</p>
+          <div class="price-line">Patios from £45/m² (labour only)</div>
+        </div>
+        <div class="card">
+          <h3>Rendering &amp; Small Projects</h3>
+          <p>Rendering repairs, small areas, steps, raised beds, planters and brickwork jobs.</p>
+          <div class="price-line">From £150–£250</div>
+        </div>
+        <div class="card">
+          <h3>Lawn Mowing</h3>
+          <p>One-off cuts or regular maintenance to keep your garden under control.</p>
+          <div class="price-line">From £20 per visit</div>
+        </div>
+        <div class="card">
+          <h3>Hedge Trimming</h3>
+          <p>Shaping, reducing and maintaining hedges, from small sections to full boundaries.</p>
+          <div class="price-line">From £30 per section</div>
+        </div>
+        <div class="card">
+          <h3>Jet Washing</h3>
+          <p>Driveways, patios, paths and walls jet washed and refreshed.</p>
+          <div class="price-line">From £50 per area</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="prices">
+      <div class="section-title">Price Guide</div>
+      <div class="section-heading">Bright &amp; Clear Pricing</div>
+      <p class="section-subtitle">
+        Final prices depend on size, access and condition. Every job is
+        quoted fairly after a quick visit – no pressure, no obligation.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Service</th>
+            <th>From</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Lawn Mowing</td>
+            <td>£20</td>
+          </tr>
+          <tr>
+            <td>Hedge Trimming</td>
+            <td>£30</td>
+          </tr>
+          <tr>
+            <td>Jet Washing</td>
+            <td>£50</td>
+          </tr>
+          <tr>
+            <td>Patio Jet Wash + Re-sand</td>
+            <td>£75</td>
+          </tr>
+          <tr>
+            <td>Retaining Walls</td>
+            <td>£300–£350</td>
+          </tr>
+          <tr>
+            <td>Garden Walls</td>
+            <td>£300</td>
+          </tr>
+          <tr>
+            <td>Patio Install (labour only)</td>
+            <td>£45/m²</td>
+          </tr>
+          <tr>
+            <td>Small Building Projects</td>
+            <td>£250</td>
+          </tr>
+          <tr>
+            <td>Rendering Repairs</td>
+            <td>£150</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="price-note">
+        Minimum local call-out usually £40. All quotes are free – you only book in
+        if you're happy with the price.
+      </div>
+    </section>
+
+    <section id="reviews">
+      <div class="section-title">Reviews</div>
+      <div class="section-heading">What Customers Say</div>
+      <div class="reviews">
+        <div class="review">
+          “Driveway jet washed and looks brand new. Fast, polite and very fair on price.”
+          <br /><strong>– Mark, Ashburton</strong>
+        </div>
+        <div class="review">
+          “Built a retaining wall and sorted our garden out. Tidy job and turned up when he said he would.”
+          <br /><strong>– Sarah, Buckfastleigh</strong>
+        </div>
+        <div class="review">
+          “Regular lawn cuts and hedge trims. Reliable and easy to deal with.”
+          <br /><strong>– Lisa, Totnes</strong>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-title">Contact</div>
+      <div class="section-heading">Book Your Free Quote</div>
+      <p class="section-subtitle">
+        The quickest way to get a quote is to call or WhatsApp a photo of the job.
+        You’ll get a clear, honest price and a time that works for you.
+      </p>
+      <div class="contact-box">
+        <h3>Call / Text / WhatsApp</h3>
+        <div class="contact-phone">07894 464649</div>
+        <p>Send photos of your garden or project for a faster quote.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; <span id="year"></span> <span>Able Builders &amp; Garden Services</span> · Ashburton, Devon · All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
